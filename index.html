@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №1</title>
+</head>
+<body>
+    <h1>Лабораторна робота №1. Варіант 1</h1>
+
+    <h2>Зміст</h2>
+    <a href="#text">Текст</a>
+    <a href="#list">Список</a>
+    <a href="#table">Таблиця</a>
+    <a href="#form">Форма</a>
+
+    <h2 id="text">Оформлений текст</h2>
+
+    <p>
+        Для будь-якого натурального числа
+        <b> n>2</b> рівняння <i>a</i><sup>n</sup> + <i>b</i><sup>n</sup> =
+        <i>c</i><sup>n</sup>
+        <b>не має рішень</b>
+        при цілих ненульових числах a, b, c.
+    </p>
+    <p>Приклад нижнього індексу: a<sub>1</sub>, a<sub>2</sub>.</p>
+    
+    <h2 id="list">Структура університету</h2>
+    <ul>
+        <li>Факультет комп'ютерних наук
+            <ul>
+                <li>Кафедра програмної інженерії</li>
+                <li>Кафедра штучного інтелекту</li>
+            </ul>
+        </li>
+
+        <li>Факультет комп'ютерної інженерії
+            та управління
+            <ul>
+                <li>Кафедра ЕОМ</li>
+                <li>Кафедра АПОТ</li>
+            </ul>
+        </li>
+    </ul>
+
+    <img src="images.jpg" alt="Університет" width="400">
+
+    <h2 id="table">Курси валют</h2>
+
+    <table border="1">
+        <tr>
+            <th>Валюта</th>
+            <th>Купівля</th>
+            <th>Продаж</th>
+        </tr>
+        <tr>
+            <td>USD</td>
+            <td>45,09</td>
+            <td>45,62</td>
+        </tr>
+        <tr>
+            <td>EUR</td>
+            <td>48,50</td>
+            <td>49,23</td>
+        </tr>
+    </table>
+
+    <h2 id="form">Голосування</h2>
+
+    <form action="" method="get">
+        <p>Який формат навчання вам подобається?</p>
+
+        <label>
+            <input type="radio" name="send" value="online" required>
+            Дистанційне
+        </label>
+
+        <label>
+            <input type="radio" name="send" value="offline">
+            Очге
+        </label>
+
+        <label>
+            <input type="radio" name="send" value="mixed">
+            Змішане
+        </label>
+
+        <p>
+            <button type="submit">Голосувати</button>
+        </p>
+    </form>
+</body>
+</html>
