@@ -1,93 +1,121 @@
-
 <!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Лабораторна робота №1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №1 — Варіант 4</title>
 </head>
 <body>
-    <h1>Лабораторна робота №1. Варіант 1</h1>
+    <h1>Лабораторна робота №1. Варіант 4</h1>
+    <main>
+        <section>
+            <h2>Кількість перестановок</h2>
+            <p>
+                Загальна кількість перестановок з <i>n</i><br>
+                елементів дорівнює <b>добутку всіх</b><br>
+                <b>цілих чисел</b> від <i>1</i> до <i>n</i>:<br>
+                P<sub>n</sub> = 1&bull;2&bull;3&bull;...&bull;(n-2)&bull;(n-1)&bull;n.
+            </p>
+        </section>
 
-    <h2>Зміст</h2>
-    <a href="#text">Текст</a>
-    <a href="#list">Список</a>
-    <a href="#table">Таблиця</a>
-    <a href="#form">Форма</a>
+        <section>
+            <h2>Дисципліни третього курсу</h2>
+            <dl>
+                <dt><b>Веб-розробка</b></dt>
+                <dd>Створення вебсторінок за допомогою HTML, CSS і JavaScript.</dd>
+                <dt><b>Комп’ютерні мережі</b></dt>
+                <dd>Передавання даних, адресація та маршрутизація пакетів.</dd>
+                <dt><b>Архітектура комп’ютерів</b></dt>
+                <dd>Будова процесора, організація пам’яті та виконання команд.</dd>
+                <dt><b>Системне програмне забезпечення</b></dt>
+                <dd>Робота з операційною системою, процесами та драйверами.</dd>
+            </dl>
+        </section>
 
-    <h2 id="text">Оформлений текст</h2>
+        <section>
+            <h2>Періодична система хімічних елементів</h2>
+            <table>
+                <caption>Перші три періоди</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Період</th>
+                        <th scope="col">1</th>
+                        <th scope="col">2</th>
+                        <th colspan="10" scope="col">3&ndash;12</th>
+                        <th scope="col">13</th>
+                        <th scope="col">14</th>
+                        <th scope="col">15</th>
+                        <th scope="col">16</th>
+                        <th scope="col">17</th>
+                        <th scope="col">18</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1</th>
+                        <td><sup>1</sup>H</td>
+                        <td colspan="16"></td>
+                        <td><sup>2</sup>He</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2</th>
+                        <td><sup>3</sup>Li</td>
+                        <td><sup>4</sup>Be</td>
+                        <td colspan="10"></td>
+                        <td><sup>5</sup>B</td>
+                        <td><sup>6</sup>C</td>
+                        <td><sup>7</sup>N</td>
+                        <td><sup>8</sup>O</td>
+                        <td><sup>9</sup>F</td>
+                        <td><sup>10</sup>Ne</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3</th>
+                        <td><sup>11</sup>Na</td>
+                        <td><sup>12</sup>Mg</td>
+                        <td colspan="10"></td>
+                        <td><sup>13</sup>Al</td>
+                        <td><sup>14</sup>Si</td>
+                        <td><sup>15</sup>P</td>
+                        <td><sup>16</sup>S</td>
+                        <td><sup>17</sup>Cl</td>
+                        <td><sup>18</sup>Ar</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-    <p>
-        Для будь-якого натурального числа
-        <b> n>2</b> рівняння <i>a</i><sup>n</sup> + <i>b</i><sup>n</sup> =
-        <i>c</i><sup>n</sup>
-        <b>не має рішень</b>
-        при цілих ненульових числах a, b, c.
-    </p>
-    <p>Приклад нижнього індексу: a<sub>1</sub>, a<sub>2</sub>.</p>
-    
-    <h2 id="list">Структура університету</h2>
-    <ul>
-        <li>Факультет комп'ютерних наук
-            <ul>
-                <li>Кафедра програмної інженерії</li>
-                <li>Кафедра штучного інтелекту</li>
-            </ul>
-        </li>
+        <section>
+            <h2>Комплектуючі ПК</h2>
+            <form method="get">
+                <p><label>Процесор <input type="text" name="cpu" required></label></p>
+                <p><label>Материнська плата <input type="text" name="board"></label></p>
+                <p><label>Відеокарта <input type="text" name="gpu"></label></p>
+                <p><label>Оперативна пам’ять (ГБ)
+                    <input type="number" name="ram" min="1" required>
+                </label></p>
+                <p>
+                    <label for="drive">Накопичувач</label>
+                    <select id="drive" name="drive">
+                        <option>SSD</option>
+                        <option>HDD</option>
+                    </select>
+                    <label>Обсяг (ГБ) <input type="number" name="capacity" min="1"></label>
+                </p>
+                <button type="submit">Надіслати</button>
+                <button type="reset">Очистити</button>
+            </form>
+        </section>
 
-        <li>Факультет комп'ютерної інженерії
-            та управління
-            <ul>
-                <li>Кафедра ЕОМ</li>
-                <li>Кафедра АПОТ</li>
-            </ul>
-        </li>
-    </ul>
-
-    <img src="images.jpg" alt="Університет" width="400">
-
-    <h2 id="table">Курси валют</h2>
-
-    <table border="1">
-        <tr>
-            <th>Валюта</th>
-            <th>Купівля</th>
-            <th>Продаж</th>
-        </tr>
-        <tr>
-            <td>USD</td>
-            <td>45,09</td>
-            <td>45,62</td>
-        </tr>
-        <tr>
-            <td>EUR</td>
-            <td>48,50</td>
-            <td>49,23</td>
-        </tr>
-    </table>
-
-    <h2 id="form">Голосування</h2>
-
-    <form method="get">
-        <p>Який формат навчання вам подобається?</p>
-
-        <label>
-            <input type="radio" name="send" value="online" required>
-            Дистанційне
-        </label>
-
-        <label>
-            <input type="radio" name="send" value="offline">
-            Очге
-        </label>
-
-        <label>
-            <input type="radio" name="send" value="mixed">
-            Змішане
-        </label>
-
-        <p>
-            <button type="submit">Голосувати</button>
-        </p>
-    </form>
+        <section>
+            <h2>Ресурси ХНУРЕ</h2>
+            <img src="images/nure.svg" width="300" height="126" usemap="#resources" alt="ХНУРЕ, кафедра ЕОМ та розклад занять">
+            <map name="resources">
+                <area shape="rect" coords="0,0,299,39" href="https://nure.ua/" alt="Сайт ХНУРЕ">
+                <area shape="rect" coords="0,43,299,82" href="https://dec.nure.ua/" alt="Кафедра ЕОМ">
+                <area shape="rect" coords="0,86,299,125" href="https://cist.nure.ua/" alt="Розклад занять">
+            </map>
+        </section>
+    </main>
 </body>
 </html>
